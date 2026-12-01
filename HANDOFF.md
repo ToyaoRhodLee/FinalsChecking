@@ -18,4 +18,15 @@ No Output.
 Finalize Title/logo/design - theme.
 Notification feature.
 
-Week 3:
+Week 3: Peer Audit:
+      Form Partner: No Contact
+                    No Output when schedule is saved 
+                    All working except settings 
+                    When scrolled navigation is not there
+                    Overall it's good and accessible 
+                    It just needs more improvement 
+      From Ma'am:   Error Prevention
+                    Navigation 
+                    Workability 
+                    Personalization 
+                    
