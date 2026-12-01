@@ -29,9 +29,9 @@ Week 3: Peer Audit:
                     Navigation 
                     Workability 
                     Personalization 
-Week 4: Final Result:
-      Layout changes: Navigation 
+Week 4: Updated Final Result:
+      Design changes: Navigation 
                       Workability
                       Layout
                       Fuctionality
-                      
+                      Audio (Alerts)
